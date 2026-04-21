@@ -19,7 +19,7 @@ A página apresenta um layout de duas colunas:
 ## 📂 Estrutura de Arquivos
 
 ```
-d:/Curso WEB/Animacao/
+
 ├── 📂 images/
 │   ├── logo.svg
 │   ├── emoji-1.svg
